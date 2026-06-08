@@ -1,0 +1,10 @@
+build*/
+.qtc_clangd/
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile
+*.pro.user
+*.autosave
+*.user
+.qmake.stash

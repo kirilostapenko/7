@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ResultsScreen</class>
+ <widget class="QWidget" name="ResultsScreen">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>16</number>
+   </property>
+   <property name="leftMargin">
+    <number>24</number>
+   </property>
+   <property name="topMargin">
+    <number>24</number>
+   </property>
+   <property name="rightMargin">
+    <number>24</number>
+   </property>
+   <property name="bottomMargin">
+    <number>24</number>
+   </property>
+
+   <item>
+    <widget class="QLabel" name="labelTitle">
+     <property name="text">
+      <string>Session Results</string>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>14</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Results group box -->
+   <item>
+    <widget class="QGroupBox" name="groupResults">
+     <property name="title"><string></string></property>
+     <layout class="QHBoxLayout" name="resultsHLayout">
+      <property name="spacing"><number>0</number></property>
+
+      <!-- Time -->
+      <item>
+       <layout class="QVBoxLayout">
+        <item>
+         <widget class="QLabel" name="labelTimeTitle">
+          <property name="text"><string>⏱ Time</string></property>
+          <property name="alignment"><set>Qt::AlignCenter</set></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelTimeValue">
+          <property name="text"><string>00:00</string></property>
+          <property name="alignment"><set>Qt::AlignCenter</set></property>
+          <property name="font">
+           <font><pointsize>20</pointsize><bold>true</bold></font>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+
+      <!-- Speed -->
+      <item>
+       <layout class="QVBoxLayout">
+        <item>
+         <widget class="QLabel" name="labelSpeedTitle">
+          <property name="text"><string>🏎 Speed</string></property>
+          <property name="alignment"><set>Qt::AlignCenter</set></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelSpeedValue">
+          <property name="text"><string>0 CPM</string></property>
+          <property name="alignment"><set>Qt::AlignCenter</set></property>
+          <property name="font">
+           <font><pointsize>20</pointsize><bold>true</bold></font>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+
+      <!-- Accuracy -->
+      <item>
+       <layout class="QVBoxLayout">
+        <item>
+         <widget class="QLabel" name="labelAccuracyTitle">
+          <property name="text"><string>🎯 Accuracy</string></property>
+          <property name="alignment"><set>Qt::AlignCenter</set></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelAccuracyValue">
+          <property name="text"><string>100%</string></property>
+          <property name="alignment"><set>Qt::AlignCenter</set></property>
+          <property name="font">
+           <font><pointsize>20</pointsize><bold>true</bold></font>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+
+     </layout>
+    </widget>
+   </item>
+
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation"><enum>Qt::Vertical</enum></property>
+    </spacer>
+   </item>
+
+   <!-- Buttons -->
+   <item>
+    <layout class="QHBoxLayout">
+     <item>
+      <spacer><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnRestart">
+       <property name="text"><string>Restart Training</string></property>
+       <property name="minimumWidth"><number>140</number></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnReturn">
+       <property name="text"><string>Return to Main</string></property>
+       <property name="minimumWidth"><number>140</number></property>
+      </widget>
+     </item>
+     <item>
+      <spacer><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer>
+     </item>
+    </layout>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
